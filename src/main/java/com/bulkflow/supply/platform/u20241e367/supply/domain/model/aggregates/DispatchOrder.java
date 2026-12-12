@@ -3,6 +3,7 @@ package com.bulkflow.supply.platform.u20241e367.supply.domain.model.aggregates;
 import com.bulkflow.supply.platform.u20241e367.shared.domain.model.valueobjects.MaterialQuantity;
 import com.bulkflow.supply.platform.u20241e367.supply.domain.model.valueobjects.DispatchStatus;
 
+import java.time.LocalDateTime;
 import java.util.Date;
 
 public class DispatchOrder {
@@ -12,20 +13,23 @@ public class DispatchOrder {
     private String productioinLineCode;
     private MaterialQuantity requestedQuantity;
     private DispatchStatus dispatchStatus;
-    private Date requestedAt;
+    private LocalDateTime requestedAt;
 
     public DispatchOrder(Long id,
                          Long siloId,
                          String productioinLineCode,
                          MaterialQuantity requestedQuantity,
                          DispatchStatus dispatchStatus,
-                         Date requestedAt) {
+                         LocalDateTime requestedAt) {
         this.id = id;
         this.siloId = siloId;
         this.productioinLineCode = productioinLineCode;
         this.requestedQuantity = requestedQuantity;
         this.dispatchStatus = dispatchStatus;
         this.requestedAt = requestedAt;
+    }
+    public LocalDateTime getRequestedAt() {
+        return requestedAt;
     }
 
 
@@ -69,11 +73,9 @@ public class DispatchOrder {
         this.dispatchStatus = dispatchStatus;
     }
 
-    public Date getRequestedAt() {
-        return requestedAt;
-    }
 
-    public void setRequestedAt(Date requestedAt) {
+
+    public void setRequestedAt(LocalDateTime requestedAt) {
         this.requestedAt = requestedAt;
     }
 }
