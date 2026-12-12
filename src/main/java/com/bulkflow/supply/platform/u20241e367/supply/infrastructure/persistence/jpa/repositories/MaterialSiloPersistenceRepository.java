@@ -1,6 +1,6 @@
-package com.bulkflow.supply.platform.u202321613.supply.infrastructure.persistence.jpa.repositories;
+package com.bulkflow.supply.platform.u20241e367.supply.infrastructure.persistence.jpa.repositories;
 
-import com.bulkflow.supply.platform.u202321613.supply.infrastructure.persistence.jpa.entities.MaterialSiloPersistenceEntity;
+import com.bulkflow.supply.platform.u20241e367.supply.infrastructure.persistence.jpa.entities.MaterialSiloPersistenceEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

@@ -1,4 +1,4 @@
-package com.bulkflow.supply.platform.u20241e367.supply.domain.repository;
+package com.bulkflow.supply.platform.u20241e367.supply.domain.repositories;
 
 import com.bulkflow.supply.platform.u20241e367.supply.domain.model.aggregates.DispatchOrder;
 

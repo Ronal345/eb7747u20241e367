@@ -1,7 +1,7 @@
-package com.bulkflow.supply.platform.u202321613.supply.infrastructure.persistence.jpa.entities;
+package com.bulkflow.supply.platform.u20241e367.supply.infrastructure.persistence.jpa.entities;
 
-import com.bulkflow.supply.platform.u202321613.shared.domain.model.valueobjects.MaterialUnit;
-import com.bulkflow.supply.platform.u202321613.shared.infrastructure.persistence.jpa.entities.AuditableAbstractPersistenceEntity;
+import com.bulkflow.supply.platform.u20241e367.shared.domain.model.valueobjects.MaterialUnit;
+import com.bulkflow.supply.platform.u20241e367.shared.infrastructure.persistence.jpa.entities.AuditableAbstractPersistenceEntity;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
