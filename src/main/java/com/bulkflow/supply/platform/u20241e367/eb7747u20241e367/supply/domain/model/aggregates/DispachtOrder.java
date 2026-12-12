@@ -15,7 +15,7 @@ public class DispachtOrder {
     private Date requestedAt;
 
     public DispachtOrder(Long id,
-                         MaterialSilo siloId,
+                         Long siloId,
                          String productioinLineCode,
                          MaterialQuantity requestedQuantity,
                          DispatchStatus dispatchStatus,
@@ -25,6 +25,55 @@ public class DispachtOrder {
         this.productioinLineCode = productioinLineCode;
         this.requestedQuantity = requestedQuantity;
         this.dispatchStatus = dispatchStatus;
+        this.requestedAt = requestedAt;
+    }
+
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public Long getSiloId() {
+        return siloId;
+    }
+
+    public void setSiloId(Long siloId) {
+        this.siloId = siloId;
+    }
+
+    public String getProductioinLineCode() {
+        return productioinLineCode;
+    }
+
+    public void setProductioinLineCode(String productioinLineCode) {
+        this.productioinLineCode = productioinLineCode;
+    }
+
+    public MaterialQuantity getRequestedQuantity() {
+        return requestedQuantity;
+    }
+
+    public void setRequestedQuantity(MaterialQuantity requestedQuantity) {
+        this.requestedQuantity = requestedQuantity;
+    }
+
+    public DispatchStatus getDispatchStatus() {
+        return dispatchStatus;
+    }
+
+    public void setDispatchStatus(DispatchStatus dispatchStatus) {
+        this.dispatchStatus = dispatchStatus;
+    }
+
+    public Date getRequestedAt() {
+        return requestedAt;
+    }
+
+    public void setRequestedAt(Date requestedAt) {
         this.requestedAt = requestedAt;
     }
 }
